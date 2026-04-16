@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission - NF Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    
+</head>
+
+<body>
+
+    <div class="bg-shape"></div>
+
+    <!-- Header -->
+<header>
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>NF</span> Academy
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+
+            <!-- Navigation -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="teachers.html">Teachers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="addmisson.html" class="btn-cta">Apply for Admission</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+
+<!-- Admission Hero Section -->
+<section class="admission-hero">
+    <div class="container">
+        <span class="label">ADMISSIONS OPEN</span>
+        <h1 class="hero-title">Start Your Learning Journey</h1>
+        <p class="hero-desc">
+            Join NF Academy and take the first step towards a brighter future. Fill out our detailed admission form,
+            attend assessments, and become part of a world-class educational experience.
+        </p>
+        <a href="#admission-form" class="btn-cta">Apply Now</a>
+    </div>
+</section>
+
+
+
+    <!-- Steps -->
+    <section class="container admission-steps reveal">
+    <div class="step-card">
+        <div class="step-number">01</div>
+        <h3>Submit Application</h3>
+        <p>Complete the detailed admission form with your personal, parent, and academic details.</p>
+    </div>
+
+    <div class="step-card">
+        <div class="step-number">02</div>
+        <h3>Assessment & Interview</h3>
+        <p>Attend a short assessment and personal interview to evaluate your suitability for the selected course.</p>
+    </div>
+
+    <div class="step-card">
+        <div class="step-number">03</div>
+        <h3>Fee Payment</h3>
+        <p>Once accepted, complete the fee payment process to confirm your enrollment.</p>
+    </div>
+
+    <div class="step-card">
+        <div class="step-number">04</div>
+        <h3>Welcome Onboard</h3>
+        <p>Receive a welcome kit and start your learning journey with NF Academy.</p>
+    </div>
+</section>
+
+
+    <!-- Admission Form -->
+    <section class="container reveal">
+        <div class="admission-form-wrap">
+            <h2>Admission Form</h2>
+
+            <form id="admissionForm" novalidate>
+                <!-- Personal Info -->
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" name="fname" required minlength="2">
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" name="lname" required minlength="2">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">Select Gender</option>
+                                <option>Male</option>
+                                <option>Female</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Parent Info -->
+                <div class="form-section reveal">
+                    <h3>Parent / Guardian Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pname">Parent Name</label>
+                            <input type="text" id="pname" name="pname" required minlength="2">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required pattern="^\+?\d{10,15}$">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="relation">Relation</label>
+                            <select id="relation" name="relation" required>
+                                <option value="">Select Relation</option>
+                                <option>Father</option>
+                                <option>Mother</option>
+                                <option>Guardian</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Previous Education -->
+                <div class="form-section reveal">
+                    <h3>Previous Education</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prevschool">School / College Name</label>
+                            <input type="text" id="prevschool" name="prevschool" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="prevgrade">Last Grade / Class Completed</label>
+                            <input type="text" id="prevgrade" name="prevgrade" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Selection -->
+                <div class="form-section reveal">
+                    <h3>Course Selection</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="course">Choose Course</label>
+                            <select id="course" name="course" required>
+                                <option value="">Select Course</option>
+                                <option>Primary Foundation</option>
+                                <option>Secondary Sciences</option>
+                                <option>Web Development</option>
+                                <option>English Proficiency</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Notes</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Application Submitted!</h2>
+            <p>Your admission form has been successfully submitted. Our team will contact you shortly.</p>
+            <button id="modalOk" class="btn-cta">OK</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container reveal">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <div class="logo-icon"></div>
+                        <span>NF</span> Academy
+                    </div>
+                    <p>NF Academy is committed to delivering high-quality education with a strong emphasis on character development and modern teaching methodologies.</p>
+                    <div class="footer-social">
+                        <a href="" class="social-icon">F</a>
+                        <a href="" class="social-icon">T</a>
+                        <a href="" class="social-icon">In</a>
+                        <a href="" class="social-icon">Ig</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Our Courses</a></li>
+                        <li><a href="faq.html">Faq</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Programs</h4>
+                    <ul>
+                        <li><a href="">Primary Section</a></li>
+                        <li><a href="">Middle Section</a></li>
+                        <li><a href="">Secondary Section</a></li>
+                        <li><a href="">Computer Classes</a></li>
+                        <li><a href="">English Language</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p>📍 Main Branch, Street Name, City, Pakistan</p>
+                    <p>📞 +92 300 1234567</p>
+                    <p>✉️ info@nfacademy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NF Academy. All rights reserved. Designed for Quality Education.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  
+<script src="script.js"></script>
+</body>
+</html>

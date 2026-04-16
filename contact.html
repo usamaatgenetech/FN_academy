@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - NF Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <style>
+       
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="bg-shape"></div>
+
+    <!-- Header -->
+<header>
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo">
+    <img src="images/logo.png" alt="">
+</div>
+                <span>NF</span> Academy
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+
+            <!-- Navigation -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="Teachers.html">Teachers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="addmisson.html" class="btn-cta">Apply for Admission</a>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero reveal">
+        <div class="container">
+            <span class="label">GET IN TOUCH</span>
+            <h1 style="font-size: 48px; font-weight: 800; margin-top: 10px;">We're Here to Help</h1>
+            <p style="color: var(--text-gray); max-width: 700px; margin: 15px auto; font-size: 16px;">
+                Have a question about our curriculum, fee structure, or admission process? Send us a message and our
+                support team will respond within 24 hours.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="container reveal">
+        <div class="contact-grid">
+            <div class="info-container">
+                <div class="info-box">
+                    <h3>📍 Visit Our Campus</h3>
+                    <p>Building 42, Education Hub Area, Block 13, Karachi, Pakistan.</p>
+                </div>
+                <div class="info-box">
+                    <h3>📞 Support Lines</h3>
+                    <p>Main Office: +92 300 1234567<br>Principal Office: +92 321 9876543</p>
+                </div>
+                <div class="info-box">
+                    <h3>✉️ Email Channels</h3>
+                    <p>General: info@nfacademy.com<br>Admissions: apply@nfacademy.com</p>
+                </div>
+                <div class="info-box">
+                    <h3>⏰ Working Hours</h3>
+                    <p>Monday - Friday: 08:00 AM - 04:00 PM<br>Saturday: 09:00 AM - 01:00 PM</p>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap">
+                <form id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" name="fname" placeholder="John" required minlength="2">
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" name="lname" placeholder="Doe" required minlength="2">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Interested Course</label>
+                        <select id="course" name="course" required>
+                            <option value="">Select course</option>
+                            <option>Primary Foundation</option>
+                            <option>Secondary Sciences</option>
+                            <option>Web Development</option>
+                            <option>English Proficiency</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can we assist you today?"
+                            required minlength="10"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Success Modal -->
+<div id="successModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Thank You!</h2>
+        <p>Your inquiry has been submitted successfully. We will get back to you within 24 hours.</p>
+        <button id="modalOk" class="btn-cta">OK</button>
+    </div>
+</div>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container reveal">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 20px;">
+                        <div class="logo-icon"></div> <span>NF</span> Academy
+                    </div>
+                    <p>NF Academy is committed to delivering high-quality education with a strong emphasis on character
+                        development and modern teaching methodologies.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon">F</a>
+                        <a href="#" class="social-icon">T</a>
+                        <a href="#" class="social-icon">In</a>
+                        <a href="#" class="social-icon">Ig</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="course.html">Our Courses</a></li>
+                        <li><a href="faq.html">Faq</a></li>
+                        <li><a href="Contacts.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Programs</h4>
+                    <ul>
+                        <li><a href="#">Primary Section</a></li>
+                        <li><a href="#">Middle Section</a></li>
+                        <li><a href="#">Secondary Section</a></li>
+                        <li><a href="#">Computer Classes</a></li>
+                        <li><a href="#">English Language</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p>📍 Main Branch, Street Name, City, Pakistan</p>
+                    <p>📞 +92 300 1234567</p>
+                    <p>✉️ info@nfacademy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NF Academy. All rights reserved. Designed for Quality Education.</p>
+            </div>
+        </div>
+    </footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+
+</html>
